@@ -3,7 +3,7 @@ import Photo from "../assets/PF_MAURII_PRO.jpg";
 
 function About() {
   return (
-    <section className="w-screen h-auto bg-white flex justify-center px-4 py-16">
+    <section className="w-screen h-auto bg-white flex justify-center px-6 py-12">
       <div className="flex flex-col max-w-2xl items-center text-center">
         {/* Profile Image */}
         <img

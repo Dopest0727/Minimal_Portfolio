@@ -25,7 +25,7 @@ function Hero() {
       { y: -window.innerHeight }, // start above screen
       {
         y: 0,
-        duration: 1.2,
+        duration: 2,
         ease: "bounce.out",
         delay: 1.25, // wait until HELLO starts animating
       }

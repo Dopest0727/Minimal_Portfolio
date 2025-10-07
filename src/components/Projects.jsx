@@ -1,20 +1,21 @@
 import React from "react";
+import betterAuthImg from "../assets/project-photos/MAURI_AUTH.png";
 
 const projects = [
+  {
+    title: "BetterAuth",
+    description: "Lorem",
+    link: "https://fempunktertravel.netlify.app/",
+    code: "https://github.com/Dopest0727/project-chatbot",
+    tags: ["NextJS", "Typescrypt", "TailwindCSS", "Prisma"],
+    img: betterAuthImg,
+  },
   {
     title: "Guess Who",
     description:
       "The goal for this project was to create a copy of the popular game 'Guess Who'.",
     link: "https://sexpunkterwho.netlify.app/",
     code: "https://github.com/Dopest0727/project-guess-who",
-    tags: ["HTML5", "CSS3", "JavaScript"],
-  },
-  {
-    title: "Chatbot",
-    description:
-      "A chat bot that helps you choose a destination for your next travel (with a twist).",
-    link: "https://fempunktertravel.netlify.app/",
-    code: "https://github.com/Dopest0727/project-chatbot",
     tags: ["HTML5", "CSS3", "JavaScript"],
   },
   {
@@ -80,7 +81,11 @@ const Projects = () => {
           >
             {/* Project Image */}
             <div className="h-48 bg-gray-100 flex items-center justify-center text-gray-400">
-              Screenshot / Image
+              <img
+                src={project.img}
+                alt={project.title}
+                className="object-cover object-top h-full w-full"
+              />
             </div>
 
             {/* Content */}

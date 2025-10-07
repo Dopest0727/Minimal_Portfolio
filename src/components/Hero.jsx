@@ -36,7 +36,7 @@ function Hero() {
 
   return (
     <section className="w-screen h-screen bg-white dark:bg-black flex items-center justify-center py-12 px-6">
-      <h1 className="text-black text-7xl dark:text-white font-semibold font-['montserrat'] text-center flex items-center justify-center">
+      <h1 className="text-black lg:text-9xl dark:text-white font-semibold font-['montserrat'] text-center flex items-center justify-center">
         {text.split("").map((letter, index) => (
           <span
             key={index}

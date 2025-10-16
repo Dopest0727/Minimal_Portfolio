@@ -1,9 +1,10 @@
 import React from "react";
 import betterAuthImg from "../assets/project-photos/MAURI_AUTH.png";
+import taskImg from "../assets/project-photos/MAURII_TASK.png";
 
 const projects = [
   {
-    title: "BetterAuth",
+    title: "BetterAuth by Maurii",
     description: "Lorem",
     link: "https://fempunktertravel.netlify.app/",
     code: "https://github.com/Dopest0727/project-chatbot",
@@ -11,12 +12,12 @@ const projects = [
     img: betterAuthImg,
   },
   {
-    title: "Guess Who",
-    description:
-      "The goal for this project was to create a copy of the popular game 'Guess Who'.",
+    title: "TaskManager by Maurii",
+    description: "Lorem.",
     link: "https://sexpunkterwho.netlify.app/",
     code: "https://github.com/Dopest0727/project-guess-who",
-    tags: ["HTML5", "CSS3", "JavaScript"],
+    tags: ["NextJS", "Typescrypt", "TailwindCSS", "API"],
+    img: taskImg,
   },
   {
     title: "Weather App",
@@ -27,11 +28,11 @@ const projects = [
     tags: ["HTML5", "CSS3", "JavaScript"],
   },
   {
-    title: "Business Site",
+    title: "Guess Who",
     description:
-      "A basic yet beautiful interface for an event business located in HK, served as an introduction to JS.",
-    link: "https://fyrapunkter.netlify.app/",
-    code: "https://github.com/Dopest0727/project-business-site",
+      "The goal for this project was to create a copy of the popular game 'Guess Who'.",
+    link: "https://sexpunkterwho.netlify.app/",
+    code: "https://github.com/Dopest0727/project-guess-who",
     tags: ["HTML5", "CSS3", "JavaScript"],
   },
 ];

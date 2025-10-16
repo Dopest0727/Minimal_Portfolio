@@ -35,7 +35,7 @@ function Hero() {
   const text = "HELLO";
 
   return (
-    <section className="w-screen h-screen bg-white dark:bg-black flex items-center justify-center py-12 px-6">
+    <section className="w-screen h-screen bg-white dark:bg-black flex flex-col items-center justify-center py-12 px-6">
       <h1 className="text-black lg:text-9xl dark:text-white font-semibold font-['montserrat'] text-center flex items-center justify-center">
         {text.split("").map((letter, index) => (
           <span
@@ -49,6 +49,9 @@ function Hero() {
         <span ref={dotRef} className="text-orange-500 ml-1 inline-block">
           .
         </span>
+      </h1>
+      <h1 className="lg:text-8xl text-black font-['esteban'] font-thin">
+        &#40; I'm Maurii &#41;
       </h1>
     </section>
   );
